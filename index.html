@@ -8,11 +8,11 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="PROJECT X//EDGE | Character Project">
   <meta property="og:description" content="一撃の、その先へ。MUGEN / IKEMEN GO Character Distribution.">
-  <title>PROJECT X//EDGE | Official Character Portal</title>
+  <title>PROJECT X//EDGE | ダウンロード</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
-  <link rel="stylesheet" href="./style.css?v=2">
-  <script defer src="./site-config.js"></script>
-  <script defer src="./script.js?v=2"></script>
+  <link rel="stylesheet" href="./style.css?v=download3">
+  <script defer src="./site-config.js?v=download3"></script>
+  <script defer src="./script.js?v=download3"></script>
 </head>
 <body>
   <a class="skip-link" href="#characters">キャラクター一覧へ移動</a>
@@ -27,8 +27,8 @@
       </a>
       <button id="menu-toggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="メニューを開く"><span></span><span></span><span></span></button>
       <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
-        <a href="#characters">CHARACTERS</a><a href="#downloads">DOWNLOAD</a><a href="#updates">UPDATES</a><a href="#about">ABOUT</a>
-        <a href="#characters" class="nav-cta">EXPLORE <span aria-hidden="true">↗</span></a>
+        <a href="#downloads">ダウンロード</a><a href="#characters">キャラクター</a><a href="#updates">更新情報</a><a href="#install">導入方法</a>
+
       </nav>
     </div>
   </header>
@@ -44,7 +44,7 @@
           <h1 id="hero-title"><span class="project-word">PROJECT</span><span class="hero-word">X<span class="hero-slashes">//</span>EDGE<span class="hero-period">.</span></span></h1>
           <p class="hero-jp">一撃の、その先へ。</p>
           <p class="hero-description">キャラクターの個性を、動きと一瞬の駆け引きに。<br>MUGEN / IKEMEN GOの新たな戦闘体験を目指す、キャラクター制作プロジェクト。</p>
-          <div class="hero-actions"><a class="button button-primary" href="#characters"><span>CHARACTER SELECT</span><span class="button-icon" aria-hidden="true">↗</span></a><a class="button button-secondary" href="#downloads"><span>DOWNLOAD ZONE</span><span aria-hidden="true">↓</span></a></div>
+          <div class="hero-actions"><a class="button button-primary" href="#downloads">ダウンロード一覧</a><a class="button button-secondary" href="#characters">キャラクターを見る</a></div>
           <div class="hero-statbar"><div><strong id="hero-character-count">04</strong><span>CHARACTERS</span></div><div><strong>2D</strong><span>FIGHTING ACTION</span></div><div><strong>FREE</strong><span>FAN PROJECT</span></div></div>
         </div>
         <div class="hero-showcase" id="hero-showcase" aria-label="注目キャラクター">
@@ -64,6 +64,42 @@
 
     <div class="marquee" aria-label="PROJECT X//EDGE — MUGEN — IKEMEN GO"><div class="marquee-track" aria-hidden="true">PROJECT X//EDGE <span>✳</span> CHARACTER ARCHIVE <span>✳</span> IKEMEN GO <span>✳</span> MUGEN 1.1 <span>✳</span> NEXT-GEN ACTION <span>✳</span> PROJECT X//EDGE <span>✳</span> CHARACTER ARCHIVE <span>✳</span> IKEMEN GO <span>✳</span> MUGEN 1.1 <span>✳</span> NEXT-GEN ACTION <span>✳</span></div></div>
 
+    <section id="downloads" class="section wrap releases" aria-labelledby="download-title">
+      <header class="release-head"><p class="section-label">PROJECT X//EDGE / DOWNLOADS</p>
+        <h2 id="download-title">ダウンロード</h2><p>ゲーム本体と単体キャラクターは別々に配布します。公開中のZIPだけダウンロードできます。</p><p class="release-notice"><strong>開発版について：</strong>黒レンエクストラ、浦飯幽助EX、七夜エクストラ、竈門炭治郎は開発中のため、一部に不具合が残っている可能性があります。</p></header>
+      <div class="release-grid">
+        <article class="release-tile release-live" id="nanaya-download"><p class="release-state">公開中 ・ キャラクター単体</p><h3>七夜エクストラ</h3>
+          <p>公開済みの v0.1 です。R01同梱予定の最新版とは別です。</p>
+          <div class="release-meta"><span>v0.1</span><span>ZIP</span><span>218 MiB</span></div>
+          <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/nanaya-v0.1/Nanaya_Extra.zip">七夜エクストラ v0.1 をダウンロード</a>
+          <a class="release-notes" href="https://github.com/motolust321-commits/project-x-edge/releases/tag/nanaya-v0.1">GitHubで配布情報を見る</a>
+        </article>
+        <article class="release-tile"><p class="release-state">配布準備中 ・ ゲーム本体</p><h3>MELTY BLOOD EXTRA GO R01</h3>
+          <p>IKEMEN GO用のゲーム本体。公開版の準備ができ次第、ここに追加します。</p>
+          <p class="release-meta"><span>Windows</span><span>IKEMEN GO</span></p>
+        </article>
+        <article class="release-tile"><p class="release-state">配布準備中 ・ キャラクター単体</p><h3>黒レンエクストラ</h3>
+          <p>氷技とロンドでつなぐ近距離ファイター。プレイ用の単体版は準備中です。</p></article>
+        <article class="release-tile"><p class="release-state">配布準備中 ・ キャラクター単体</p><h3>竈門炭治郎</h3>
+          <p>水の呼吸を軸にしたファイター。プレイ用の単体版は準備中です。</p></article>
+        <article class="release-tile" id="yusuke-download"><p class="release-state">配布準備中 ・ キャラクター単体</p><h3>浦飯幽助EX</h3>
+          <p>霊丸とショットガンで戦うファイター。プレイ用の単体版は準備中です。</p></article>
+      </div>
+      <p class="release-more"><a href="https://github.com/motolust321-commits/project-x-edge/releases">GitHubのリリース一覧</a></p>
+    </section>
+    <section id="install" class="section wrap release-guide" aria-labelledby="install-title">
+      <h2 id="install-title">導入方法</h2>
+      <details><summary>単体キャラクターを追加する</summary><ol>
+        <li>ZIPを展開し、同梱の説明書と対応エンジンを確認します。</li>
+        <li>通常のIKEMEN GO / MUGEN構成では、キャラクターのDEFを含むフォルダーを <code>chars</code> に配置し、<code>data/select.def</code> に登録します。別の構成の場合は、使用中のゲームの導入手順に従ってください。</li>
+        <li>ゲームを再起動し、キャラクター選択画面を確認します。</li>
+      </ol></details>
+      <details><summary>R01本体を導入する（配布開始後）</summary><ol>
+        <li>既存のゲームとセーブをバックアップします。</li>
+        <li>公開ZIPを別フォルダーに展開し、同梱手順を確認してから起動します。</li>
+      </ol></details>
+    </section>
+
     <section id="characters" class="roster-section section wrap" aria-labelledby="roster-title">
       <div class="section-header"><div><p class="section-label"><span class="label-square"></span> 01 / CHARACTER DATABASE</p><h2 id="roster-title">SELECT YOUR <em>FIGHTER.</em></h2><p class="section-intro">キャラクターを選び、制作状況と配布情報をチェック。</p></div><div class="header-vertical"><strong id="roster-total">04</strong><span>FIGHTER FILES</span></div></div>
       <div class="filter-bar" role="group" aria-label="キャラクター一覧のフィルター"><button type="button" data-filter="all" aria-pressed="true">ALL <span id="filter-total">04</span></button><button type="button" data-filter="playable" aria-pressed="false">PLAYABLE</button><button type="button" data-filter="training" aria-pressed="false">TRAINING</button><span class="filter-right">ROSTER / PROJECT FILES</span></div>
@@ -71,10 +107,7 @@
       <div class="roster-note"><span class="note-icon" aria-hidden="true">✳</span><span>立ち絵・ZIPは順次追加。配布前のキャラクターは「準備中」と表示されます。</span><span class="roster-note-side">MORE TO COME //</span></div>
     </section>
 
-    <section id="downloads" class="download-section" aria-labelledby="download-title">
-      <div class="download-noise" aria-hidden="true"></div>
-      <div class="wrap download-layout"><div class="download-copy"><p class="section-label"><span class="label-square"></span> 02 / DOWNLOAD PROTOCOL</p><h2 id="download-title">READY FOR<br><em>THE NEXT ROUND?</em></h2><p>キャラクター本体はZIP形式で配布。公開済みキャラクターのダウンロードボタンから入手できます。公開前のものは準備中です。</p><div class="platform-tags"><span>MUGEN 1.1</span><span>IKEMEN GO</span><span>WINDOWS</span></div></div><div class="download-panel"><span class="download-panel-top">DISTRIBUTION / REPOSITORY</span><div class="download-arrow" aria-hidden="true">↘</div><strong>RELEASE ZIP</strong><p>各キャラクターの配布状況を確認</p><a href="#characters">VIEW ALL CHARACTERS <span aria-hidden="true">↗</span></a><span class="download-corner" aria-hidden="true"></span></div></div>
-    </section>
+
 
     <section id="updates" class="section updates-section wrap" aria-labelledby="updates-title"><div class="section-header"><div><p class="section-label"><span class="label-square"></span> 03 / DEVELOPMENT LOG</p><h2 id="updates-title">LATEST <em>UPDATES.</em></h2><p class="section-intro">サイトとキャラクター制作の最新情報。</p></div><span class="section-aside">LOG RECORDS / X//EDGE</span></div><div class="updates-list" id="updates-list"></div></section>
 

@@ -21,15 +21,15 @@
     const art = isSafeImageURL(item.image)
       ? `<img src="${escapeText(item.image)}" alt="${escapeText(item.name)} 立ち絵" loading="lazy" decoding="async">` : '';
     const download = ready
-      ? `<a class="character-download live" href="${escapeText(item.downloadUrl)}" rel="noopener noreferrer" target="_blank" aria-label="${escapeText(item.name)}のZIPをダウンロード">ZIP DOWNLOAD <span aria-hidden="true">↗</span></a>`
-      : `<span class="character-download pending" aria-disabled="true">DOWNLOAD SOON <span aria-hidden="true">—</span></span>`;
+      ? `<a class="character-download live" href="${escapeText(item.downloadUrl)}" rel="noopener noreferrer" target="_blank" aria-label="${escapeText(item.name)}のZIPをダウンロード">ZIPダウンロード</a>`
+      : `<span class="character-download pending" aria-disabled="true">配布準備中</span>`;
     return `<article class="character-card accent-${escapeText(item.accent || 'cyan')}">
       <div class="character-visual">
         <div class="character-raster" aria-hidden="true"></div>
         <div class="character-circle" aria-hidden="true"></div>
         <div class="character-watermark" aria-hidden="true">${escapeText(item.motif || 'X')}</div>
         <div class="character-image">${art}</div>
-        <span class="character-no">${escapeText(item.number || '--')}<small>/ 04</small></span>
+        <span class="character-no">${escapeText(item.number || '--')}<small>/ ${String(collection.length).padStart(2, '0')}</small></span>
         <span class="character-status"><i></i> ${escapeText(item.status || '制作中')}</span>
         <span class="character-visual-title">${escapeText(item.english || '')}</span>
         <span class="character-visual-caption">${art ? 'CHARACTER FILE' : 'ARTWORK COMING SOON'}</span>
@@ -77,6 +77,11 @@
   function updateShowcase() {
     const chosen = collection.find(item => item.id === 'nanaya') || collection[0];
     if (!chosen) return;
+    const count = String(collection.length).padStart(2, '0');
+    const featureCount = document.querySelector('.showcase-index');
+    if (featureCount) featureCount.textContent = '01 / ' + count;
+    const bottomCount = document.querySelector('.hero-bottom > :last-child');
+    if (bottomCount) bottomCount.textContent = '001 / ' + String(collection.length).padStart(3, '0');
     const img = document.getElementById('showcase-image');
     const stage = document.getElementById('hero-showcase');
     const name = document.getElementById('showcase-name');

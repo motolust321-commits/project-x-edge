@@ -297,3 +297,33 @@ html, body { max-width: 100%; overflow-x: clip; }
   .hero-statbar>div:last-child { flex: 0 1 auto; }
   .hero-statbar span { font-size: 6.4px; letter-spacing: .5px; }
 }
+
+/* Release catalog */
+.releases,.release-guide { scroll-margin-top: 88px; }
+.release-head { max-width: 48rem; margin-bottom: 2rem; }
+.release-head h2,.release-guide h2 { color:#f3f5ff;font-size:clamp(2rem,5vw,3.8rem);line-height:1.12;margin:.5rem 0 1rem;letter-spacing:-.035em; }
+.release-head>p:last-child,.release-tile p,.release-guide li { color:#c1c7e1;line-height:1.65; }
+.release-grid { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem; }
+.release-tile { padding:clamp(1.1rem,3vw,1.8rem);border:1px solid #323655;background:#111426;border-radius:12px;min-width:0; }
+.release-tile.release-live { border-color:#4ad3e6;background:linear-gradient(145deg,#102333,#111426 65%); }
+.release-tile h3 { font-size:clamp(1.15rem,2.8vw,1.65rem);margin:.4rem 0 .6rem;color:#f3f5ff;overflow-wrap:anywhere; }
+.release-tile p { margin:0 0 .85rem; }
+.release-tile .release-state { font-size:.875rem;font-weight:700;color:#c1c7e1; }
+.release-live .release-state,.release-notes,.release-more a { color:#8fe7f0; }
+.release-meta { display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .9rem; }
+.release-meta span { border:1px solid #414a67;padding:.2rem .5rem;border-radius:4px;color:#eff4ff;font-size:.875rem; }
+.release-button { display:flex;justify-content:center;align-items:center;min-height:48px;background:#9eeefa;color:#091523;border-radius:7px;padding:.6rem 1rem;text-align:center;font-weight:800;line-height:1.45; }
+.release-button:hover { background:#d2fbff; }
+.release-notes { display:block;margin-top:.8rem;font-size:.9rem; }
+.release-more { margin-top:1rem; }
+.release-notes,.release-more a { text-decoration:underline;text-underline-offset:3px; }
+.release-guide { padding-top:0; }
+.release-guide details { border:1px solid #343956;border-radius:7px;margin:0 0 .75rem;padding:.9rem 1rem;background:#101324; }
+.release-guide summary { color:#eef2ff;cursor:pointer;min-height:32px;font-weight:700; }
+.release-guide ol { padding-left:1.5rem;margin:.5rem 0 0; }
+.release-guide code { overflow-wrap:anywhere; }
+.release-button:focus-visible,.release-notes:focus-visible,.release-more a:focus-visible,.release-guide summary:focus-visible { outline:3px solid #e5b6ff;outline-offset:4px; }
+@media(max-width:720px) { .release-grid { grid-template-columns:1fr; } }
+
+.release-notice { margin-top:1rem; padding:.75rem 1rem; border:1px solid #626080; border-radius:7px; background:#17162b; }
+.release-notice strong { color:#f5e7ff; }
