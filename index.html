@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#050713">
-  <meta name="description" content="PROJECT X//EDGE — MUGEN 1.1 / IKEMEN GO 向けオリジナルキャラクター制作・配布ポータル。">
+  <meta name="description" content="PROJECT X//EDGE — MELTY BLOOD EXTRA GO R01 のWindows用本体と単体キャラクターを配布しています。">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PROJECT X//EDGE | Character Project">
-  <meta property="og:description" content="一撃の、その先へ。MUGEN / IKEMEN GO Character Distribution.">
+  <meta property="og:description" content="MELTY BLOOD EXTRA GO R01｜36ステージ入り・ステージなしの2種類から選べます。プレイ用キャラクターは別配布です。">
   <title>PROJECT X//EDGE | ダウンロード</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="stylesheet" href="./style.css?v=download3">
@@ -66,17 +66,29 @@
 
     <section id="downloads" class="section wrap releases" aria-labelledby="download-title">
       <header class="release-head"><p class="section-label">PROJECT X//EDGE / DOWNLOADS</p>
-        <h2 id="download-title">ダウンロード</h2><p>ゲーム本体と単体キャラクターは別々に配布します。公開中のZIPだけダウンロードできます。</p><p class="release-notice"><strong>開発版について：</strong>黒レンエクストラ、浦飯幽助EX、七夜エクストラ、竈門炭治郎は開発中のため、一部に不具合が残っている可能性があります。</p></header>
+        <h2 id="download-title">ダウンロード</h2><p>本体はどちらか1つを選んでください。プレイ用キャラクターはどちらにも含まれません。</p><p class="release-notice"><strong>開発版について：</strong>黒レンエクストラ、浦飯幽助EX、七夜エクストラ、竈門炭治郎は開発中のため、一部に不具合が残っている可能性があります。</p></header>
       <div class="release-grid">
+        <article class="release-tile release-live" id="r01" style="display:flex;flex-direction:column;scroll-margin-top:90px">
+          <p class="release-state">公開中 ・ ゲーム本体 ・ Windows</p>
+          <h3>MELTY BLOOD EXTRA GO R01<br>36ステージ入り</h3>
+          <p>MBAA風カメラを採用したMBTLの2Dステージを36種類収録。対応キャラを追加すれば、ステージの準備は不要です。</p>
+          <div class="release-meta" style="margin-top:auto"><span>IKEMEN GO</span><span>ZIP</span><span>482.5 MiB</span></div>
+          <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/r01/MELTY_BLOOD_EXTRA_GO_R01_36Stages.zip">36ステージ入り版をダウンロード</a>
+          <a class="release-notes" href="#install">キャラとステージの追加方法を見る</a>
+        </article>
+        <article class="release-tile release-live" id="r01-lite" style="display:flex;flex-direction:column;scroll-margin-top:90px">
+          <p class="release-state">公開中 ・ ゲーム本体 ・ Windows</p>
+          <h3>MELTY BLOOD EXTRA GO R01<br>ステージなし</h3>
+          <p>手持ちのステージを使う方向け。起動前に対応キャラとステージをそれぞれ1つ以上追加してください。</p>
+          <div class="release-meta" style="margin-top:auto"><span>IKEMEN GO</span><span>ZIP</span><span>98.7 MiB</span></div>
+          <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/r01/MELTY_BLOOD_EXTRA_GO_R01_NoStages.zip">ステージなし版をダウンロード</a>
+          <a class="release-notes" href="#install">キャラとステージの追加方法を見る</a>
+        </article>
         <article class="release-tile release-live" id="nanaya-download"><p class="release-state">公開中 ・ キャラクター単体</p><h3>七夜エクストラ</h3>
-          <p>公開済みの v0.1 です。R01同梱予定の最新版とは別です。</p>
+          <p>プレイ用キャラクターの単体版です。現在開発中の最新版とは異なります。</p>
           <div class="release-meta"><span>v0.1</span><span>ZIP</span><span>218 MiB</span></div>
           <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/nanaya-v0.1/Nanaya_Extra.zip">七夜エクストラ v0.1 をダウンロード</a>
           <a class="release-notes" href="https://github.com/motolust321-commits/project-x-edge/releases/tag/nanaya-v0.1">GitHubで配布情報を見る</a>
-        </article>
-        <article class="release-tile"><p class="release-state">配布準備中 ・ ゲーム本体</p><h3>MELTY BLOOD EXTRA GO R01</h3>
-          <p>最新R01のゲーム本体のみ。プレイ用キャラは同梱せず、MBAA風カメラのMBTL 2Dステージ36種が入ります。今は公開前です。</p>
-          <p class="release-meta"><span>Windows</span><span>IKEMEN GO</span></p>
         </article>
         <article class="release-tile"><p class="release-state">配布準備中 ・ キャラクター単体</p><h3>黒レンエクストラ</h3>
           <p>氷技とロンドでつなぐ近距離ファイター。プレイ用の単体版は準備中です。</p></article>
@@ -89,14 +101,16 @@
     </section>
     <section id="install" class="section wrap release-guide" aria-labelledby="install-title">
       <h2 id="install-title">導入方法</h2>
-      <details><summary>単体キャラクターを追加する</summary><ol>
+      <details open><summary>R01本体を起動する</summary><ol>
+        <li>どちらかの本体ZIPを新しいフォルダーにすべて展開し、<code>START_EXTRA.bat</code> がある場所を開きます。</li>
+        <li>R01対応キャラクターをフォルダーごと <code>data/MELTY_BLOOD_EXTRA/characters/IKEMEN_GO/</code> に入れます。追加用ZIPが <code>data</code> から始まる場合は、本体の <code>data</code> と同じ階層に展開します。</li>
+        <li><strong>ステージなし版のみ</strong>、ステージを画像やBGMの入ったフォルダーごと <code>data/MELTY_BLOOD_EXTRA/stages/IKEMEN_GO/</code> に入れます。</li>
+        <li><code>START_EXTRA.bat</code> を実行すると、キャラとステージが自動登録されます。</li>
+      </ol></details>
+      <details><summary>一般的なIKEMEN GO・MUGENに単体キャラを追加する</summary><ol>
         <li>ZIPを展開し、同梱の説明書と対応エンジンを確認します。</li>
         <li>通常のIKEMEN GO / MUGEN構成では、キャラクターのDEFを含むフォルダーを <code>chars</code> に配置し、<code>data/select.def</code> に登録します。別の構成の場合は、使用中のゲームの導入手順に従ってください。</li>
         <li>ゲームを再起動し、キャラクター選択画面を確認します。</li>
-      </ol></details>
-      <details><summary>R01本体を導入する（配布開始後）</summary><ol>
-        <li>既存のゲームとセーブをバックアップします。</li>
-        <li>公開ZIPを別フォルダーに展開します。対戦するには、先に別配布のキャラクターを追加してください。</li>
       </ol></details>
     </section>
 
