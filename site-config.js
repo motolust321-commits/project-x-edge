@@ -19,7 +19,7 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "クレセント・ハーフ・フル・TLの4モードを選べます。TLではラピッドの切り替えも可能です。",
       features: ["HIGH-SPEED", "KNIFE COMBAT", "COMBO"],
-      version: "R01", fileSize: "552.4 MiB", image: "./assets/characters/ナナヤの開いた手の構え.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
+      version: "R01", fileSize: "552.5 MiB", image: "./assets/characters/ナナヤの開いた手の構え.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
     },
     {
       id: "sanchan", number: "02", name: "さんちゃん", english: "SANCHAN",
@@ -47,7 +47,7 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "水の呼吸を軸にしたファイター。",
       features: ["WATER", "SWORD", "COMBO"],
-      version: "R01", fileSize: "490.4 MiB", image: "", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Tanjiro_R01.zip", accent: "ice", motif: "水"
+      version: "R01", fileSize: "490.3 MiB", image: "", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Tanjiro_R01.zip", accent: "ice", motif: "水"
     },
     {
       id: "yusuke", number: "06", name: "浦飯幽助EX", english: "YUSUKE URAMESHI EX",
@@ -58,6 +58,7 @@ window.XEDGE_CONFIG = {
     }
   ],
   updates: [
+    { date: "2026.12.21", label: "R01", title: "4人の単体版と3キャラ入り本体を更新", text: "七夜・黒レン・炭治郎・幽助の被弾画像の指定を修正し、幽助の画像番号の重複を解消しました。本体の3人も更新済みです。幽助は単体版から追加できます。" },
     { date: "2026.12.18", label: "R01", title: "3キャラ入り本体と4人の単体版を公開", text: "七夜・黒レン・炭治郎と36ステージを収録。浦飯幽助EXは単体版を追加すると使えます。" },
     { date: "2026.11.22", label: "SITE", title: "PROJECT X//EDGE ダウンロードサイト、公開準備を開始", text: "サイトの初期版を制作。正式なキャラクター画像と配布ZIPへのリンクは順次追加予定です。" },
     { date: "2026.11.22", label: "ROSTER", title: "キャラクター紹介枠を4名分用意", text: "七夜エクストラ / さんちゃん / 白レン / 黒レンの紹介ページを準備しました。" }
