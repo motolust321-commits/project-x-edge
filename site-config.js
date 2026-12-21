@@ -19,7 +19,7 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "クレセント・ハーフ・フル・TLの4モードを選べます。TLではラピッドの切り替えも可能です。",
       features: ["HIGH-SPEED", "KNIFE COMBAT", "COMBO"],
-      version: "R01", fileSize: "552.5 MiB", image: "./assets/characters/ナナヤの開いた手の構え.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
+      version: "R01", fileSize: "552.5 MiB", image: "./assets/characters/nanaya-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
     },
     {
       id: "sanchan", number: "02", name: "さんちゃん", english: "SANCHAN",
@@ -40,21 +40,21 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "氷技とロンドでつなぐ近距離ファイター。ラピッドのON／OFFを選べます。",
       features: ["ICE", "RONDO", "COMBO"],
-      version: "R01", fileSize: "239.7 MiB", image: "", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/BlackLen_Extra_R01.zip", accent: "rose", motif: "黒"
+      version: "R01", fileSize: "239.7 MiB", image: "./assets/characters/blacklen-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/BlackLen_Extra_R01.zip", accent: "rose", motif: "黒"
     },
     {
       id: "tanjiro", number: "05", name: "竈門炭治郎", english: "TANJIRO KAMADO",
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "水の呼吸を軸にしたファイター。",
       features: ["WATER", "SWORD", "COMBO"],
-      version: "R01", fileSize: "490.3 MiB", image: "", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Tanjiro_R01.zip", accent: "ice", motif: "水"
+      version: "R01", fileSize: "490.3 MiB", image: "./assets/characters/tanjiro-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Tanjiro_R01.zip", accent: "ice", motif: "水"
     },
     {
       id: "yusuke", number: "06", name: "浦飯幽助EX", english: "YUSUKE URAMESHI EX",
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "霊丸とショットガンで戦うファイター。キャラ選択画面では「浦飯幽助」と表示されます。",
       features: ["SPIRIT GUN", "SHOTGUN", "COMBO"],
-      version: "R01", fileSize: "774.0 MiB", image: "", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Urameshi_Yusuke_EX_R01.zip", accent: "cyan", motif: "霊"
+      version: "R01", fileSize: "774.0 MiB", image: "./assets/characters/yusuke-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Urameshi_Yusuke_EX_R01.zip", accent: "cyan", motif: "霊"
     }
   ],
   updates: [
