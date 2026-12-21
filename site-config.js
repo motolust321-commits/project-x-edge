@@ -19,7 +19,7 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "クレセント・ハーフ・フル・TLの4モードを選べます。TLではラピッドの切り替えも可能です。",
       features: ["HIGH-SPEED", "KNIFE COMBAT", "COMBO"],
-      version: "R01", fileSize: "552.5 MiB", image: "./assets/characters/nanaya-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
+      version: "R01", fileSize: "552.4 MiB", image: "./assets/characters/nanaya-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Nanaya_Extra_R01.zip", accent: "cyan", motif: "七"
     },
     {
       id: "sanchan", number: "02", name: "さんちゃん", english: "SANCHAN",
@@ -54,10 +54,11 @@ window.XEDGE_CONFIG = {
       type: "playable", category: "PLAYABLE CHARACTER", status: "公開中",
       description: "霊丸とショットガンで戦うファイター。キャラ選択画面では「浦飯幽助」と表示されます。",
       features: ["SPIRIT GUN", "SHOTGUN", "COMBO"],
-      version: "R01", fileSize: "774.0 MiB", image: "./assets/characters/yusuke-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Urameshi_Yusuke_EX_R01.zip", accent: "cyan", motif: "霊"
+      version: "R01", fileSize: "773.9 MiB", image: "./assets/characters/yusuke-r01-20261221.png", downloadUrl: "https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Urameshi_Yusuke_EX_R01.zip", accent: "cyan", motif: "霊"
     }
   ],
   updates: [
+    { date: "2026.12.21", label: "R01", title: "4人の単体版で対戦前の読み込みを短縮", text: "七夜・黒レン・炭治郎・幽助EXの重複画像を共有し、画質とコマ数を維持しました。R01の対応パッド設定では、発動条件を満たすとLBでアークドライブ、RBでラストアークが出せます。" },
     { date: "2026.12.21", label: "R01", title: "炭治郎のライフバーと幽助EXの立ち待機を修正", text: "1対1で炭治郎の顔が枠からはみ出す不具合を修正しました。幽助EXは操作せずに待っていても通常の立ち待機を繰り返します。トップの顔アイコンから公開中の4人を選べます。" },
     { date: "2026.12.21", label: "R01", title: "4人の単体版と3キャラ入り本体を更新", text: "七夜・黒レン・炭治郎・幽助の被弾画像の指定を修正し、幽助の画像番号の重複を解消しました。本体の3人も更新済みです。幽助は単体版から追加できます。" },
     { date: "2026.12.18", label: "R01", title: "3キャラ入り本体と4人の単体版を公開", text: "七夜・黒レン・炭治郎と36ステージを収録。浦飯幽助EXは単体版を追加すると使えます。" },
