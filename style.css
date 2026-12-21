@@ -329,7 +329,7 @@ html, body { max-width: 100%; overflow-x: clip; }
 .release-notice strong { color:#f5e7ff; }
 
 /* R01 — character portraits and the four featured fighters */
-.hero-showcase, .character-visual { container-type: inline-size; }
+.hero-showcase, .character-visual { container-type: inline-size; overflow: clip; }
 .showcase-character-art { inset: 48px 12px 135px 38px; }
 .character-image { inset: 14px 0 65px; }
 .showcase-character-art img, .character-image img {
@@ -360,10 +360,10 @@ html, body { max-width: 100%; overflow-x: clip; }
 }
 .portrait-picker button:hover { border-color: #e2f8ff; transform: translateX(3px); }
 .portrait-picker button[aria-pressed="true"] { border-color: var(--cyan); background: #23517b; box-shadow: 0 0 0 1px var(--cyan), 0 0 17px #5ae0ff4f; }
-.portrait-picker img { position: absolute; top: 0; left: 50%; height: 596%; width: auto; translate: -54% 0; pointer-events: none; }
-.portrait-picker [data-fighter="tanjiro"] img { height: 663%; translate: -50% -8%; }
+.portrait-picker img { position: absolute; top: 0; left: 50%; height: 570%; width: auto; translate: -55% -1.5%; pointer-events: none; }
+.portrait-picker [data-fighter="tanjiro"] img { height: 640%; translate: -50% -8.7%; }
 .portrait-picker [data-fighter="yusuke"] img { height: 618%; translate: -56% 0; }
-.portrait-picker [data-fighter="black-len"] img { height: 532%; translate: -43% 0; }
+.portrait-picker [data-fighter="black-len"] img { height: 498%; translate: -55% 0; }
 @container (max-width: 425px) {
   .portrait-picker { left: 15px; gap: 7px; }
   .portrait-picker button { width: 44px; height: 44px; }
