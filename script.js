@@ -19,7 +19,7 @@
   function cardHTML(item) {
     const ready = isWebURL(item.downloadUrl);
     const art = isSafeImageURL(item.image)
-      ? `<img src="${escapeText(item.image)}" alt="${escapeText(item.name)} 立ち絵" loading="lazy" decoding="async">` : '';
+      ? `<img data-fighter="${escapeText(item.id)}" src="${escapeText(item.image)}" alt="${escapeText(item.name)} 立ち絵" loading="lazy" decoding="async">` : '';
     const download = ready
       ? `<a class="character-download live" href="${escapeText(item.downloadUrl)}" rel="noopener noreferrer" target="_blank" aria-label="${escapeText(item.name)}のZIPをダウンロード">ZIPダウンロード</a>`
       : `<span class="character-download pending" aria-disabled="true">配布準備中</span>`;
@@ -31,7 +31,7 @@
         <div class="character-image">${art}</div>
         <span class="character-no">${escapeText(item.number || '--')}<small>/ ${String(collection.length).padStart(2, '0')}</small></span>
         <span class="character-status"><i></i> ${escapeText(item.status || '制作中')}</span>
-        <span class="character-visual-title">${escapeText(item.english || '')}</span>
+        <span class="character-visual-title" data-fighter="${escapeText(item.id)}">${escapeText(item.english || '')}</span>
         <span class="character-visual-caption">${art ? 'CHARACTER FILE' : 'ARTWORK COMING SOON'}</span>
         <span class="card-corner corner-a" aria-hidden="true"></span><span class="card-corner corner-b" aria-hidden="true"></span>
       </div>
@@ -75,28 +75,65 @@
   }
 
   function updateShowcase() {
-    const chosen = collection.find(item => item.id === 'nanaya') || collection[0];
-    if (!chosen) return;
-    const count = String(collection.length).padStart(2, '0');
-    const featureCount = document.querySelector('.showcase-index');
-    if (featureCount) featureCount.textContent = '01 / ' + count;
-    const bottomCount = document.querySelector('.hero-bottom > :last-child');
-    if (bottomCount) bottomCount.textContent = '001 / ' + String(collection.length).padStart(3, '0');
-    const img = document.getElementById('showcase-image');
     const stage = document.getElementById('hero-showcase');
+    const img = document.getElementById('showcase-image');
     const name = document.getElementById('showcase-name');
     const sub = document.getElementById('showcase-sub');
     const status = document.getElementById('showcase-status');
-    if (name) name.textContent = chosen.english || chosen.name || 'FEATURED CHARACTER';
-    if (sub) sub.textContent = chosen.name || '';
-    if (status) status.textContent = chosen.status || 'IN DEVELOPMENT';
-    if (img && isSafeImageURL(chosen.image)) {
-      img.addEventListener('load', () => stage?.classList.add('has-portrait'), { once: true });
-      img.addEventListener('error', () => stage?.classList.remove('has-portrait'), { once: true });
+    const featureCount = stage?.querySelector('.showcase-index');
+    const bottomCount = document.querySelector('.hero-bottom > :last-child');
+    const downloadSections = {
+      nanaya: 'nanaya-download', tanjiro: 'tanjiro-r01',
+      yusuke: 'yusuke-download', 'black-len': 'black-len-r01'
+    };
+    const roster = Object.keys(downloadSections)
+      .map(id => collection.find(item => item.id === id))
+      .filter(item => item && isSafeImageURL(item.image));
+    if (!stage || !img || !name || !sub || !status || !roster.length) return;
+    const link = document.createElement('a');
+    const row = sub.parentElement;
+    link.append(...row.childNodes);
+    row.replaceWith(link);
+    name.setAttribute('aria-live', 'polite');
+    const picker = document.createElement('div');
+    picker.className = 'portrait-picker';
+    picker.setAttribute('role', 'group');
+    picker.setAttribute('aria-label', '注目キャラクターを選択');
+    const buttons = roster.map((item, i) => {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.fighter = item.id;
+      button.title = item.name;
+      button.setAttribute('aria-label', item.name + 'を表示');
+      const face = new Image();
+      face.alt = '';
+      face.src = item.image;
+      button.append(face);
+      button.addEventListener('click', () => show(i));
+      picker.append(button);
+      return button;
+    });
+    function show(i) {
+      const chosen = roster[i];
+      if (img.dataset.fighter === chosen.id) return;
+      buttons.forEach((button, index) => button.setAttribute('aria-pressed', String(index === i)));
+      if (featureCount) featureCount.textContent = [i + 1, roster.length].map(n => String(n).padStart(2, '0')).join(' / ');
+      if (bottomCount) bottomCount.textContent = [i + 1, roster.length].map(n => String(n).padStart(3, '0')).join(' / ');
+      name.textContent = chosen.english || chosen.name;
+      name.dataset.fighter = chosen.id;
+      sub.textContent = chosen.name;
+      status.textContent = chosen.status || 'IN DEVELOPMENT';
+      link.href = '#' + downloadSections[chosen.id];
+      link.setAttribute('aria-label', chosen.name + 'のダウンロード欄へ');
+      img.dataset.fighter = chosen.id;
+      img.alt = chosen.name + ' 立ち絵';
       img.src = chosen.image;
-      img.alt = `${chosen.name} 立ち絵`;
-      if (img.complete && img.naturalWidth > 0) stage?.classList.add('has-portrait');
     }
+    img.addEventListener('load', () => stage.classList.add('has-portrait'));
+    img.addEventListener('error', () => stage.classList.remove('has-portrait'));
+    if (roster.length > 1) stage.insertBefore(picker, name.parentElement);
+    show(0);
+    if (img.complete && img.naturalWidth > 0) stage.classList.add('has-portrait');
   }
 
   renderCards();
