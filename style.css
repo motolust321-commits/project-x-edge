@@ -327,3 +327,50 @@ html, body { max-width: 100%; overflow-x: clip; }
 
 .release-notice { margin-top:1rem; padding:.75rem 1rem; border:1px solid #626080; border-radius:7px; background:#17162b; }
 .release-notice strong { color:#f5e7ff; }
+
+/* R01 — character portraits and the four featured fighters */
+.hero-showcase, .character-visual { container-type: inline-size; }
+.showcase-character-art { inset: 48px 12px 135px 38px; }
+.character-image { inset: 14px 0 65px; }
+.showcase-character-art img, .character-image img {
+  position: absolute; top: 50%; left: 50%; translate: -50% -50%;
+  width: auto; height: 100%; max-width: none;
+}
+/* Tanjiro's 960 x 768 canvas includes 62px above and 99px below his 607px pose. */
+.showcase-character-art img[data-fighter="tanjiro"], .character-image img[data-fighter="tanjiro"] {
+  height: 126.52%; top: 53.05%; left: 50.3%;
+}
+.showcase-foot strong, .character-visual-title { letter-spacing: -.045em; }
+.showcase-foot strong { font-size: min(52px, 10.3cqw); }
+.character-visual-title { font-size: min(39px, 9.8cqw); }
+:is(.showcase-foot strong, .character-visual-title)[data-fighter="black-len"] { font-size: min(43px, 8.45cqw); }
+:is(.showcase-foot strong, .character-visual-title)[data-fighter="tanjiro"] { font-size: min(42px, 8.3cqw); }
+:is(.showcase-foot strong, .character-visual-title)[data-fighter="yusuke"] { font-size: min(39px, 7.1cqw); }
+.showcase-foot a { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--line); padding-top: 10px; margin-top: 10px; font-size: 12px; letter-spacing: 1px; color: #d3e3ff; }
+.showcase-foot a span:last-child { font-size: 18px; color: var(--cyan); }
+.showcase-foot a:hover { color: var(--cyan); }
+.portrait-picker {
+  position: absolute; z-index: 8; left: 24px; top: 43%; transform: translateY(-50%);
+  display: grid; gap: 9px;
+}
+.portrait-picker button {
+  position: relative; padding: 0; width: 52px; height: 52px; cursor: pointer; overflow: hidden;
+  background: linear-gradient(145deg, #20355b, #0d122c); border: 1px solid #526386;
+  border-radius: 2px; transition: border-color .2s, box-shadow .2s, transform .2s;
+}
+.portrait-picker button:hover { border-color: #e2f8ff; transform: translateX(3px); }
+.portrait-picker button[aria-pressed="true"] { border-color: var(--cyan); background: #23517b; box-shadow: 0 0 0 1px var(--cyan), 0 0 17px #5ae0ff4f; }
+.portrait-picker img { position: absolute; top: 0; left: 50%; height: 596%; width: auto; translate: -54% 0; pointer-events: none; }
+.portrait-picker [data-fighter="tanjiro"] img { height: 663%; translate: -50% -8%; }
+.portrait-picker [data-fighter="yusuke"] img { height: 618%; translate: -56% 0; }
+.portrait-picker [data-fighter="black-len"] img { height: 532%; translate: -43% 0; }
+@container (max-width: 425px) {
+  .portrait-picker { left: 15px; gap: 7px; }
+  .portrait-picker button { width: 44px; height: 44px; }
+  .showcase-character-art { inset: 49px 8px 119px 39px; }
+  .showcase-foot { bottom: 19px; left: 17px; right: 17px; }
+  .character-visual-title { left: 16px; }
+  .character-status { top: 14px; right: 13px; padding: 5px 7px; font-size: 9px; }
+  .character-no { top: 15px; left: 14px; font-size: 27px; }
+  .showcase-head { left: 16px; right: 20px; letter-spacing: 1.3px; }
+}
