@@ -11,7 +11,7 @@
   <title>PROJECT X//EDGE | ダウンロード</title>
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
   <link rel="stylesheet" href="./style.css?v=art-20261221b">
-  <script defer src="./site-config.js?v=art-20261221"></script>
+  <script defer src="./site-config.js?v=art-20261221b"></script>
   <script defer src="./script.js?v=art-20261221"></script>
   <style>
     @media (min-width: 980px) { .release-grid.r01-singles { grid-template-columns: repeat(3, minmax(0,1fr)); } }
@@ -71,7 +71,7 @@
 
     <section id="downloads" class="section wrap releases" aria-labelledby="download-title">
       <header class="release-head"><p class="section-label">PROJECT X//EDGE / DOWNLOADS</p>
-        <h2 id="download-title">ダウンロード</h2><p>初めて遊ぶ方は「3キャラ入り本体」を選んでください。浦飯幽助EXを追加すれば、4人から選べます。</p><p class="release-notice"><strong>2026年12月21日更新</strong>　3キャラ入り本体と4人の単体版を更新しました。開発版のため、一部に不具合が残っている可能性があります。</p>
+        <h2 id="download-title">ダウンロード</h2><p>初めて遊ぶ方は「3キャラ入り本体」を選んでください。浦飯幽助EXを追加すれば、4人から選べます。</p><p class="release-notice"><strong>2026年12月21日更新</strong>　炭治郎のライフバー修正は単体版から追加できます。12月21日の4人更新版を導入済みなら、炭治郎のZIP内の <code>external</code> だけで反映できます。開発版のため、一部に不具合が残っている可能性があります。</p>
         <p class="release-notice"><strong>使用上の注意</strong>　このページで配布しているR01本体以外でキャラクターを使用すると、顔ポートレートやエフェクトの位置がずれるなど、不具合が起きる場合があります。</p></header>
       <div class="release-grid">
         <article class="release-tile release-live" id="r01-start" style="display:flex;flex-direction:column;scroll-margin-top:90px">
@@ -85,7 +85,7 @@
         <article class="release-tile release-live" id="yusuke-download" style="display:flex;flex-direction:column;scroll-margin-top:90px">
           <p class="release-state">4人目を追加 ・ キャラクター単体</p>
           <h3>浦飯幽助EX</h3>
-          <p>3キャラ入り本体に追加すると、4人目として使えます。ZIP内の <code>data</code> を本体の同名フォルダーに統合してください。</p>
+          <p>3キャラ入り本体に追加すると、4人目として使えます。放置中も通常の立ち待機を繰り返します。ZIP内の <code>data</code> を本体の同名フォルダーに統合してください。</p>
           <div class="release-meta" style="margin-top:auto"><span>R01</span><span>ZIP</span><span>774.0 MiB</span></div>
           <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Urameshi_Yusuke_EX_R01.zip">浦飯幽助EXをダウンロード</a>
           <a class="release-notes" href="#install">キャラの追加方法を見る</a>
@@ -112,7 +112,7 @@
         <article class="release-tile release-live" id="tanjiro-r01" style="display:flex;flex-direction:column;scroll-margin-top:90px">
           <p class="release-state">3キャラ入り本体に収録 ・ 単体版</p>
           <h3>竈門炭治郎</h3>
-          <p>水の呼吸を軸にしたファイター。</p>
+          <p>1対1のライフバーで顔が拡大される不具合を修正しました。単体版は <code>data</code> と <code>external</code> の両方を本体に統合してください。</p>
           <div class="release-meta" style="margin-top:auto"><span>R01</span><span>ZIP</span><span>490.3 MiB</span></div>
           <a class="release-button" href="https://github.com/motolust321-commits/project-x-edge/releases/download/r01/Tanjiro_R01.zip">竈門炭治郎をダウンロード</a>
           <a class="release-notes" href="#install">キャラの追加方法を見る</a>
@@ -148,6 +148,7 @@
       <details open><summary>幽助などの単体キャラを追加する</summary><ol>
         <li>ゲームを終了し、同じキャラの旧版がある場合はゲームの外にバックアップします。</li>
         <li>キャラのZIPを展開し、中の <code>data</code> フォルダーを <code>START_EXTRA.bat</code> と同じ場所にコピーして統合します。<code>data</code> の中にさらに <code>data</code> を作らないようにしてください。</li>
+        <li>炭治郎の単体版にはライフバーの修正が含まれます。既存の <code>external/mods/MBEX_AutoPortrait.lua</code> をバックアップしてから、ZIP内の <code>external</code> も本体に統合してください。</li>
         <li><code>START_EXTRA.bat</code> で再起動します。幽助はキャラ選択画面に「浦飯幽助」と表示されます。</li>
       </ol></details>
       <details><summary>キャラなしの本体を導入する</summary><ol>
