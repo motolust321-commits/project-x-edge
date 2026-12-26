@@ -9,6 +9,11 @@
 <style>
 *{box-sizing:border-box}html{color-scheme:dark}body{margin:0;background:#060919;color:#eff7ff;font:16px/1.8 'Yu Gothic',Meiryo,sans-serif}header,main,footer{width:min(1100px,90%);margin:auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:22px 0;font:italic 900 19px Arial,sans-serif;letter-spacing:.04em}em,.tag,code{color:#82e7ff}small,.tag,footer{font:600 12px/1.6 Arial,sans-serif;letter-spacing:.13em}small,footer{color:#abb8d4}.hero{position:relative;isolation:isolate;overflow:hidden;border:1px solid #35436b;border-radius:12px;padding:clamp(26px,5vw,62px);background:linear-gradient(115deg,#0c142c 36%,#152854 68%,#452c68)}svg{position:absolute;bottom:0;right:0;width:65%;height:100%;z-index:-2}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0b1329 34%,transparent 75%);z-index:-1}h1{font:italic 900 clamp(32px,5.2vw,65px)/.98 Arial,sans-serif;letter-spacing:-.045em;margin:21px 0}h1 span{color:#91e6ff}h2{font-size:clamp(20px,2.4vw,27px);margin:22px 0 0}p{margin:4px 0 26px;color:#d1d9f1;font-size:15px}a{display:inline-flex;align-items:center;gap:16px;padding:14px 25px;background:#8feaff;color:#081427;text-decoration:none;font-size:17px;font-weight:bold;border-radius:5px;box-shadow:0 0 35px #51caff28}a:hover{background:white}a:focus-visible{outline:3px solid white;outline-offset:5px}a:after{content:'↓';font:700 22px/1 Arial}.meta{display:block;margin-top:12px;letter-spacing:.08em}section{padding:8px 0 22px}section h2{font-size:21px}ol{padding:0;list-style:none;counter-reset:step;color:#d6deef}li{position:relative;counter-increment:step;padding:10px 0 10px 3em;border-top:1px solid #24304c}li:before{content:'0' counter(step);position:absolute;left:0;font:bold 14px/2 monospace;color:#90a8ff}code{overflow-wrap:anywhere;font-size:1em}footer{padding:16px 0 32px;border-top:1px solid #24304c} @media(max-width:720px){.hero{padding:28px 20px 140px}svg{width:100%;height:320px;opacity:.8}.hero:before{background:linear-gradient(#0b1329 35%,transparent 92%)}header{font-size:16px}header small,footer{font-size:10px}p{font-size:14px}a{font-size:15px;padding:13px 16px}li{font-size:14px;padding-left:2.5em}h1{font-size:clamp(28px,8.4vw,48px)}}
 #shiki{margin-top:22px;padding:clamp(22px,3.2vw,38px) clamp(22px,5vw,62px);display:flex;align-items:center;justify-content:space-between;gap:22px;background:linear-gradient(115deg,#101835,#191733);border:1px solid #414574;border-radius:12px}#shiki h2{margin:6px 0;font-size:clamp(22px,2.4vw,28px)}#shiki p{margin:0}#shiki a{white-space:nowrap;background:#cdc2ff;box-shadow:0 0 30px #aa8aff1a}#shiki a:hover{background:#fff}#shiki .tag{color:#cdc2ff}#shiki .meta{text-align:center} @media(max-width:880px){#shiki{flex-direction:column;align-items:flex-start}#shiki .meta{text-align:left}} @media(max-width:370px){#shiki a{font-size:14px;padding:12px;gap:8px}}
+.nana-data{margin:22px 0 0;font-size:15px;line-height:1.65;font-variant-numeric:tabular-nums;color:#e1eafa}
+.nana-data h3{font-size:17px;margin:0 0 9px;color:#f3f7ff}.nana-data p{font-size:14px;margin:8px 0 0;color:#bdcde4}.nana-data b{color:#9ceaff}
+.nana-data table{border-spacing:0;width:100%;table-layout:fixed;font-size:inherit;line-height:1.5}.nana-data th,.nana-data td{padding:8px 12px;text-align:right;border-bottom:1px solid #2c3c5e}.nana-data th:first-child{width:37%;text-align:left}.nana-data tbody th{font-weight:500}.nana-data thead th{background:#1c2c50;color:#a5eaff;font-size:14px}.nana-data thead th:nth-child(3){color:#d3bdff}.nana-data thead th:nth-child(4){color:#ffdda0}.nana-data .total td,.nana-data .total th{font-weight:700;color:white;background:#162542}.nana-data td{white-space:nowrap}
+.nana-sound{display:flex;flex-wrap:wrap;gap:6px 24px;padding:12px 15px;background:#0a152d;border-left:3px solid #94dfff;margin:18px 0 0}.nana-sound span{white-space:nowrap}.nana-data details{margin:15px 0 0}.nana-data summary{cursor:pointer;color:#c3d9ff;font-size:14px;font-weight:bold;padding:5px 0}.nana-data summary:hover{color:white}.nana-data details[open] summary{margin-bottom:8px}
+@media(max-width:620px){.nana-data{font-size:13px}.nana-data th,.nana-data td{padding:8px 3px}.nana-data thead th{font-size:12px}.nana-data th:first-child{width:34%}.nana-data p{font-size:13px}.nana-sound{display:grid;grid-template-columns:1fr 1fr;gap:5px 10px;padding:10px}.nana-sound strong{grid-column:1/-1}}
 </style>
 </head>
 <body>
@@ -47,6 +52,32 @@
 <div class="tag">MBAACC　/　制作資料</div>
 <h2 id="nanaya-title" style="margin:6px 0 10px;font-size:clamp(22px,2.4vw,28px)">七夜志貴</h2>
 <p style="margin:0">『MELTY BLOOD Actress Again Current Code』の全3スタイル（クレセントムーン・ハーフムーン・フルムーン）から、モーション画像・エフェクト・ボイス・システムデータを七夜志貴の制作に使用しています。</p>
+<div class="nana-data">
+<h3>MBAACCの資料内訳</h3>
+<table aria-label="モーション・演出"><thead><tr><th scope="col">モーション・演出</th><th scope="col">クレセント</th><th scope="col">ハーフ</th><th scope="col">フル</th></tr></thead><tbody>
+<tr class="total"><th scope="row">本体のコマ数</th><td>3,354</td><td>3,556</td><td>3,568</td></tr>
+<tr><th scope="row">本体の画像ID数</th><td>670</td><td>665</td><td>671</td></tr>
+<tr><th scope="row">本体の動作数</th><td>217</td><td>227</td><td>236</td></tr>
+<tr class="total"><th scope="row">エフェクト合計</th><td>666枚</td><td>705枚</td><td>693枚</td></tr>
+<tr><th scope="row">七夜の演出</th><td>334枚</td><td>338枚</td><td>350枚</td></tr>
+<tr><th scope="row">共通演出</th><td>185枚</td><td>185枚</td><td>185枚</td></tr>
+<tr><th scope="row">残像・補助</th><td>147枚</td><td>182枚</td><td>158枚</td></tr>
+</tbody></table>
+<p>本体は同じ絵の再登場も数えて延べ<b>10,478コマ</b>。3スタイルを通して同じ画像IDを1枚と数えると<b>724枚</b>です。残像・補助には本体と同じ絵も含みます。</p>
+<div class="nana-sound"><strong>共通音源　155本</strong><span>戦闘ボイス <b>84本</b></span><span>専用効果音 <b>5本</b></span><span>関連会話 <b>66本</b></span></div>
+<p>3スタイルで同じ音源を共有しています。関連会話には対話相手の声も含まれます。</p>
+<details><summary>ボイス・効果音の呼び出し回数とシステムの内訳</summary>
+<table aria-label="記録の種類"><thead><tr><th scope="col">記録の種類</th><th scope="col">クレセント</th><th scope="col">ハーフ</th><th scope="col">フル</th></tr></thead><tbody>
+<tr><th scope="row">戦闘ボイス</th><td>153回</td><td>158回</td><td>162回</td></tr>
+<tr><th scope="row">専用効果音</th><td>20回</td><td>21回</td><td>17回</td></tr>
+<tr><th scope="row">全動作（演出含む）</th><td>254件</td><td>265件</td><td>276件</td></tr>
+<tr><th scope="row">コマ記録</th><td>3,690件</td><td>3,896件</td><td>3,920件</td></tr>
+<tr><th scope="row">入力定義</th><td>39件</td><td>45件</td><td>47件</td></tr>
+<tr><th scope="row">攻撃設定</th><td>270件</td><td>304件</td><td>277件</td></tr>
+<tr><th scope="row">判定矩形</th><td>6,807件</td><td>7,246件</td><td>7,233件</td></tr>
+</tbody></table>
+<p>音声の回数は動作データに書かれた呼び出しの数です。コマ記録には本体、七夜の演出、画像のない2枠が含まれます。</p></details>
+</div>
 <p style="margin:16px 0 0;padding-top:14px;border-top:1px solid #35496e;color:#9eeaff;font-weight:700">MUGENで使用する場合は、調整が必要です。</p>
 </section>
 <section id="install"><h2>本体の導入方法</h2>
